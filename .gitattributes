@@ -1,0 +1,11 @@
+* text=auto
+*.dart text eol=lf
+*.gradle.kts text eol=lf
+gradlew text eol=lf
+*.bat text eol=crlf
+*.png binary
+*.pdf binary
+*.pptx binary
+*.mp4 binary
+*.jar binary
+
